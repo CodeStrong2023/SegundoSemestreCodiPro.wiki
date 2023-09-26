@@ -1,1 +1,1 @@
-🐶¡Bienvenido a la wiki HolaMundoAnimal!
+🐶¡Bienvenido al proyecto HolaMundoAnimal!
