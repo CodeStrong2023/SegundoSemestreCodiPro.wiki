@@ -1,1 +1,1 @@
-Welcome to the SegundoSemestreCodiPro wiki!
+🐶¡Bienvenido a la wiki HolaMundoAnimal!
